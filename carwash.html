@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#c0392b">
+    <meta name="author" content="Detailing Experts">
+    
+    <title>Premium Car Wash & Car Spa in Vadodara & Godhra | Detailing Experts</title>
+    <meta name="description" content="Professional Premium Car Wash & Car Spa in Vadodara and Godhra by Detailing Experts. Choose from Eco Car Wash, Normal Wax Wash and Thick Wash packages.">
+    <meta property="og:title" content="Premium Car Wash & Car Spa in Vadodara & Godhra | Detailing Experts">
+    <meta property="og:description" content="Professional car washing and car spa services in Vadodara and Godhra, with transparent packages from ₹500.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Premium Car Wash & Car Spa | Detailing Experts">
+    <meta name="twitter:description" content="Professional car wash and car spa services in Vadodara and Godhra with transparent package pricing.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root { 
+            --brand-red: #c0392b; 
+            --brand-red-dark: #962d22;
+            --brand-red-glow: rgba(192, 57, 43, 0.4); 
+            --text-dark: #1a202c; 
+            --text-gray: #4a5568; 
+            --text-light: #a0aec0;
+            --bg-light: #f8fafc; 
+            --bg-dark: #0a0a0a;
+            --bg-darker: #111111;
+            --glass-bg: rgba(255, 255, 255, 0.95); 
+            --glass-border: rgba(0, 0, 0, 0.05); 
+            --shadow-soft: 0 10px 30px rgba(0,0,0,0.05); 
+            --shadow-hover: 0 20px 40px rgba(0,0,0,0.12); 
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); 
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        html, body { max-width: 100vw; overflow-x: hidden; }
+        body { font-family: 'Inter', sans-serif; background: #fff; color: var(--text-dark); -webkit-font-smoothing: antialiased; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Orbitron', sans-serif; letter-spacing: 0.5px; }
+        .container { width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 5%; }
+        .section-padding { padding: 100px 0; }
+        .bg-light { background-color: var(--bg-light); }
+        .bg-dark { background-color: var(--bg-dark); color: #fff; }
+        .text-center { text-align: center; }
+        img { max-width: 100%; height: auto; display: block; }
+        ul { list-style: none; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+
+        .reveal { opacity: 0; transform: translateY(40px); transition: 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-zoom { opacity: 0; transform: scale(0.9); transition: 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal-zoom.active { opacity: 1; transform: scale(1); }
+        
+        .section-title { font-size: 3.5rem; margin-bottom: 20px; color: var(--text-dark); text-transform: uppercase; line-height: 1.2; }
+        .section-subtitle { font-size: 1.1rem; color: var(--text-gray); margin-bottom: 60px; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6; padding: 0 15px; }
+
+        /* NAVBAR */
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; background: var(--glass-bg); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border-bottom: 1px solid var(--glass-border); position: fixed; width: 100%; top: 0; z-index: 1000; transition: var(--transition); box-shadow: var(--shadow-soft); }
+        .navbar.scrolled { padding: 10px 5%; background: rgba(255,255,255,0.98); box-shadow: 0 5px 20px rgba(0,0,0,0.08); }
+        .nav-logo img { height: 50px; object-fit: contain; transition: var(--transition); }
+        .navbar.scrolled .nav-logo img { height: 40px; }
+        .nav-center { display: flex; gap: 30px; align-items: center; transition: var(--transition); }
+        .nav-center > a, .mega-dropdown > a { color: var(--text-dark); font-weight: 600; font-size: 0.95rem; position: relative; padding: 10px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+        .nav-center > a::after, .mega-dropdown > a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--brand-red); transition: var(--transition); }
+        .nav-center > a:hover::after, .mega-dropdown:hover > a::after, .nav-center > a.active::after { width: 100%; }
+        
+        .mega-dropdown { position: relative; cursor: pointer; }
+        .mega-content { position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(20px); width: 700px; background: #fff; border-radius: 12px; box-shadow: var(--shadow-hover); padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; opacity: 0; visibility: hidden; transition: var(--transition); border-top: 4px solid var(--brand-red); z-index: 1001; }
+        .mega-dropdown:hover .mega-content { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+        .mega-col h4 { color: var(--brand-red); font-size: 1rem; margin-bottom: 20px; border-bottom: 1px solid #edf2f7; padding-bottom: 10px; }
+        .mega-col a { display: flex; align-items: center; gap: 10px; padding: 10px 0; font-weight: 500; font-size: 0.95rem; color: var(--text-gray); border: none; transition: var(--transition); text-transform: none; letter-spacing: normal;}
+        .mega-col a i { color: var(--brand-red); opacity: 0; transform: translateX(-10px); transition: var(--transition); }
+        .mega-col a:hover { color: var(--text-dark); transform: translateX(10px); }
+        .mega-col a:hover i { opacity: 1; transform: translateX(0); }
+
+        .nav-actions { display: flex; align-items: center; gap: 20px; }
+        .nav-icon-btn { font-size: 1.2rem; color: var(--text-dark); cursor: pointer; transition: var(--transition); background: transparent; border: none; outline: none; }
+        .nav-icon-btn:hover { color: var(--brand-red); transform: scale(1.1); }
+        
+        .btn-outline { display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--brand-red); color: var(--brand-red); padding: 10px 25px; font-weight: 700; border-radius: 4px; text-transform: uppercase; font-family: 'Orbitron', sans-serif; font-size: 0.85rem; letter-spacing: 1px; }
+        .btn-outline:hover { background: var(--brand-red); color: #fff; box-shadow: 0 10px 20px var(--brand-red-glow); }
+        .btn-outline-white { border-color: #fff; color: #fff; }
+        .btn-outline-white:hover { background: #fff; color: var(--brand-red); box-shadow: 0 10px 20px rgba(255,255,255,0.2); }
+        
+        .btn-premium { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--brand-red); color: #fff; padding: 16px 45px; font-family: 'Inter', sans-serif; font-weight: 700; text-transform: uppercase; border-radius: 4px; transition: var(--transition); box-shadow: 0 10px 20px var(--brand-red-glow); clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%); letter-spacing: 1px; position: relative; overflow: hidden; border: none; cursor: pointer; }
+        .btn-premium::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); transition: 0.5s; }
+        .btn-premium:hover::before { left: 100%; }
+        .btn-premium:hover { background: var(--text-dark); transform: translateY(-3px); box-shadow: var(--shadow-hover); color: #fff; }
+
+        .mobile-toggle { display: none; font-size: 1.8rem; color: var(--text-dark); cursor: pointer; }
+
+        /* HERO SECTION */
+        .spa-hero { height: 100vh; min-height: 600px; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; background: url('https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=2070') center/cover fixed; margin-top: 0; }
+        .spa-hero-overlay { position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(10,10,10,0.9) 100%); z-index: 1; }
+        .hero-content { text-align: center; color: #fff; z-index: 2; position: relative; width: 100%; max-width: 1000px; padding: 0 5%; }
+        .hero-content h1 { font-size: 5rem; margin-bottom: 20px; text-shadow: 0 15px 30px rgba(0,0,0,0.9); text-transform: uppercase; line-height: 1.1; letter-spacing: 2px;}
+        .hero-content p { font-size: 1.4rem; margin-bottom: 40px; color: #e2e8f0; font-weight: 400; letter-spacing: 1px; }
+        .hero-btn-group { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+
+        /* SERVICES GRID */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
+        .service-card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-soft); transition: var(--transition); border: 1px solid #edf2f7; position: relative; text-align: center; padding: 40px 20px; }
+        .service-card:hover { transform: translateY(-15px); box-shadow: var(--shadow-hover); border-color: var(--brand-red); }
+        .service-icon-large { width: 90px; height: 90px; background: var(--bg-light); color: var(--brand-red); display: flex; align-items: center; justify-content: center; font-size: 2.5rem; border-radius: 50%; margin: 0 auto 25px; transition: var(--transition); border: 1px solid #edf2f7; }
+        .service-card:hover .service-icon-large { background: var(--brand-red); color: #fff; box-shadow: 0 10px 20px var(--brand-red-glow); transform: rotateY(180deg); }
+        .service-card h3 { font-size: 1.3rem; margin-bottom: 15px; }
+
+        /* WHY CHOOSE US */
+        .wcu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .wcu-card { background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: var(--shadow-soft); text-align: center; transition: var(--transition); border: 1px solid #edf2f7; position: relative; z-index: 1; }
+        .wcu-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--brand-red); transform: scaleX(0); transform-origin: left; transition: var(--transition); z-index: -1;}
+        .wcu-card:hover::before { transform: scaleX(1); }
+        .wcu-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-hover); }
+        .wcu-icon-box { width: 70px; height: 70px; margin: 0 auto 20px; background: var(--bg-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--brand-red); transition: var(--transition); }
+
+        /* CAR SPA PROCESS (IMPROVED TIMELINE) */
+        .process-wrapper { position: relative; max-width: 1000px; margin: 0 auto; }
+        .process-wrapper::after { content: ''; position: absolute; width: 4px; background: #edf2f7; top: 0; bottom: 0; left: 50%; margin-left: -2px; border-radius: 2px; }
+        .process-step { padding: 10px 40px; position: relative; background-color: inherit; width: 50%; box-sizing: border-box; margin-bottom: 25px; }
+        .process-step:nth-child(odd) { left: 0; text-align: right; }
+        .process-step:nth-child(even) { left: 50%; text-align: left; }
+        .process-icon { position: absolute; width: 60px; height: 60px; right: -30px; background-color: #fff; border: 4px solid var(--brand-red); top: 15px; border-radius: 50%; z-index: 1; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--brand-red); font-family: 'Orbitron', sans-serif; font-weight: 900; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+        .process-step:nth-child(even) .process-icon { left: -30px; }
+        .process-content { padding: 35px 30px; background-color: #fff; position: relative; border-radius: 16px; box-shadow: var(--shadow-soft); transition: var(--transition); border: 1px solid #edf2f7; }
+        .process-content:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--brand-red); }
+
+        /* PRICING SECTION */
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
+        .pricing-card { background: #fff; border-radius: 20px; padding: 40px 30px; text-align: center; box-shadow: var(--shadow-soft); transition: var(--transition); border: 1px solid #edf2f7; position: relative; overflow: hidden; }
+        .pricing-card:hover { transform: translateY(-15px); box-shadow: var(--shadow-hover); border-color: var(--brand-red); }
+        .pricing-card h3 { font-size: 1.5rem; margin-bottom: 10px; color: var(--text-dark); }
+        .pricing-price { font-size: 2.8rem; font-weight: 900; color: var(--brand-red); margin-bottom: 25px; font-family: 'Orbitron', sans-serif; }
+        .pricing-price span { font-size: 1rem; color: var(--text-gray); font-family: 'Inter', sans-serif; font-weight: 500; }
+        .pricing-list { list-style: none; margin-bottom: 30px; text-align: left; }
+        .pricing-list li { padding: 12px 0; border-bottom: 1px solid #edf2f7; color: var(--text-gray); display: flex; align-items: center; gap: 10px; font-size: 0.95rem; }
+        .pricing-list li i { color: #10b981; font-size: 1.1rem; }
+        .pricing-card .btn-outline { width: 100%; justify-content: center; }
+        
+        /* BENEFITS SECTION */
+        .benefits-container { display: flex; flex-wrap: wrap; align-items: center; gap: 50px; }
+        .benefits-img { flex: 1; min-width: 300px; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-hover); }
+        .benefits-content { flex: 1; min-width: 300px; }
+        .benefits-list { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px; }
+        .benefits-list li { display: flex; align-items: center; gap: 15px; font-size: 1.1rem; font-weight: 600; color: var(--text-dark); }
+        .benefits-list li i { color: var(--brand-red); font-size: 1.5rem; background: var(--bg-light); width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+
+        /* GALLERY INTERACTIVE OVERLAY AND MODAL */
+        .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+        .gallery-item { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 12px; cursor: pointer; }
+        .gallery-item.large { grid-column: span 2; grid-row: span 2; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.8s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-overlay { position: absolute; inset: 0; background: rgba(192, 57, 43, 0.85); opacity: 0; transition: var(--transition); display: flex; align-items: center; justify-content: center; flex-direction: column; color: #fff; text-align: center; padding: 15px; }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+        .gallery-overlay i { font-size: 2.5rem; margin-bottom: 10px; transform: translateY(20px); transition: 0.4s; }
+        .gallery-item:hover .gallery-overlay i { transform: translateY(0); }
+
+        /* LIGHTBOX MODAL FOR FULL GALLERY VIEW */
+        #lightbox-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.9); display: none; align-items: center; justify-content: center; z-index: 10000; opacity: 0; transition: opacity 0.3s ease; }
+        #lightbox-modal.active { display: flex; opacity: 1; }
+        #lightbox-img { max-width: 90%; max-height: 85vh; border-radius: 12px; box-shadow: 0 0 30px rgba(0,0,0,0.8); }
+        #lightbox-close { position: absolute; top: 30px; right: 40px; font-size: 2.5rem; color: #fff; cursor: pointer; transition: 0.3s; }
+        #lightbox-close:hover { color: var(--brand-red); transform: scale(1.1); }
+
+        /* FAQ */
+        .faq-container { max-width: 800px; margin: 0 auto; width: 100%; }
+        .faq-item { margin-bottom: 15px; border-radius: 12px; border: 1px solid #edf2f7; background: #fff; overflow: hidden; transition: var(--transition); }
+        .faq-item:hover { border-color: var(--brand-red); box-shadow: var(--shadow-soft); }
+        .faq-question { width: 100%; text-align: left; padding: 25px 30px; background: none; border: none; font-size: 1.1rem; font-weight: 600; font-family: 'Inter', sans-serif; color: var(--text-dark); cursor: pointer; display: flex; justify-content: space-between; align-items: center; outline: none; }
+        .faq-question i { color: var(--brand-red); font-size: 1.2rem; transition: var(--transition); flex-shrink: 0; margin-left: 15px; }
+        .faq-answer { padding: 0 30px; max-height: 0; overflow: hidden; transition: all 0.4s ease; color: var(--text-gray); line-height: 1.7; }
+        .faq-item.active .faq-answer { padding: 0 30px 25px; max-height: 1000px; }
+        .faq-item.active .faq-question i { transform: rotate(45deg); }
+
+        .cta-banner { background: linear-gradient(to right, rgba(0,0,0,0.9) 0%, rgba(192,57,43,0.9) 100%), url('https://images.unsplash.com/photo-1552930294-6b595f4c2974?q=80&w=2000') center/cover fixed; padding: 100px 5%; text-align: center; color: #fff; margin: 0; width: 100%; }
+        .cta-banner h2 { font-size: 4rem; margin-bottom: 20px; line-height: 1.1; }
+        .cta-banner p { font-size: 1.2rem; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+
+        /* FOOTER (MATCHED EXACTLY WITH INDEX.HTML) */
+        .footer { background: #050505; color: #fff; padding: 100px 5% 60px; border-top: 3px solid var(--brand-red); position: relative; overflow: hidden; width: 100%; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 50px; position: relative; z-index: 1; margin-bottom: 60px; max-width: 1400px; margin-left: auto; margin-right: auto; }
+        .footer-logo img { height: 60px; margin-bottom: 25px; object-fit: contain; }
+        .footer-about { color: var(--text-light); line-height: 1.7; margin-bottom: 30px; font-size: 0.95rem; }
+        .social-icons { display: flex; gap: 15px; flex-wrap: wrap; }
+        .social-icons a { width: 45px; height: 45px; border-radius: 50%; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; transition: var(--transition); font-size: 1.2rem; }
+        .social-icons a:hover { background: var(--brand-red); transform: translateY(-5px); }
+        
+        .footer-title { font-family: 'Orbitron', sans-serif; font-size: 1.2rem; margin-bottom: 30px; position: relative; padding-bottom: 10px; display: inline-block; }
+        .footer-title::after { content: ''; position: absolute; left: 0; bottom: 0; width: 40px; height: 3px; background: var(--brand-red); }
+        .footer-links { padding: 0; margin: 0; }
+        .footer-links li { margin-bottom: 15px; }
+        .footer-links a { color: var(--text-light); transition: var(--transition); display: inline-flex; align-items: center; gap: 10px; font-size: 0.95rem; word-break: break-word; }
+        .footer-links a::before { content: '\f105'; font-family: 'FontAwesome'; color: var(--brand-red); font-size: 0.8rem; flex-shrink: 0; }
+        .footer-links a:hover { color: var(--brand-red); transform: translateX(5px); }
+
+        .newsletter-form { display: flex; flex-direction: column; gap: 15px; width: 100%; }
+        .newsletter-form input { width: 100%; padding: 15px 20px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: #fff; font-family: 'Inter', sans-serif; outline: none; transition: var(--transition); }
+        .newsletter-form input:focus { border-color: var(--brand-red); background: rgba(255,255,255,0.1); }
+        
+        .footer-bottom { padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; position: relative; z-index: 1; max-width: 1400px; margin: 0 auto; color: var(--text-light); font-size: 0.9rem; }
+        .footer-legal a { margin-left: 20px; transition: var(--transition); }
+        .footer-legal a:hover { color: #fff; }
+
+        .sticky-bar { position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); box-shadow: 0 -5px 20px rgba(0,0,0,0.1); display: flex; z-index: 9999; }
+        .sticky-btn { flex: 1; text-align: center; padding: 18px 0; font-weight: 700; text-decoration: none; font-size: 1rem; display: flex; align-items: center; justify-content: center; gap: 10px; transition: var(--transition); }
+        .sticky-call { background: var(--text-dark); color: #fff; }
+        .sticky-wa { background: #25d366; color: #fff; }
+        .sticky-book { background: var(--brand-red); color: #fff; }
+        .sticky-btn:hover { filter: brightness(1.15); }
+
+        /* RESPONSIVE BREAKPOINTS */
+        @media (max-width: 1200px) {
+            .hero-content h1 { font-size: 4rem; }
+            .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        
+        @media (max-width: 991px) {
+            .nav-center { position: absolute; top: 100%; left: 0; width: 100%; background: #fff; padding: 0 20px; box-shadow: var(--shadow-hover); flex-direction: column; gap: 0; max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease; border-top: 1px solid transparent; align-items: flex-start; z-index: 1000; }
+            .nav-center.mobile-active { max-height: 60vh; opacity: 1; padding: 20px; border-top-color: #edf2f7; overflow-y: auto; }
+            .nav-center > a, .mega-dropdown { width: 100%; padding: 12px 0; border-bottom: 1px solid #f1f5f9; display: block; }
+            .nav-center > a::after, .mega-dropdown > a::after { display: none; }
+            .mega-content { position: static; transform: none; width: 100%; opacity: 1; visibility: visible; display: none; box-shadow: none; padding: 15px 0 0 15px; border: none; grid-template-columns: 1fr; gap: 15px; }
+            .mega-dropdown.active .mega-content { display: grid; }
+            .nav-actions .btn-outline { display: none; }
+            .mobile-toggle { display: block; }
+            
+            .hero-content h1 { font-size: 3.5rem; }
+            .section-padding { padding: 80px 0; }
+            
+            .process-wrapper::after { left: 30px; margin-left: -2px; }
+            .process-step, .process-step:nth-child(even), .process-step:nth-child(odd) { width: 100% !important; left: 0 !important; padding: 0 0 40px 80px !important; text-align: left !important; }
+            .process-icon { left: 0 !important; right: auto !important; top: 0 !important; transform: none !important; margin: 0 !important; }
+            .process-step:nth-child(even) .process-icon { left: 0 !important; }
+            
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-item.large { grid-column: span 1; grid-row: span 1; }
+            .review-card { min-width: 320px; }
+            .benefits-list { grid-template-columns: 1fr; }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.8rem; }
+            .section-title { font-size: 2.5rem; }
+            .cta-banner h2 { font-size: 3rem; }
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom { flex-direction: column; text-align: center; justify-content: center; }
+            .footer-legal a { margin: 0 10px; }
+            .sticky-btn span { display: none; }
+            .sticky-btn i { font-size: 1.4rem; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 { font-size: 2.2rem; }
+            .hero-content p { font-size: 1.1rem; }
+            .section-title { font-size: 2rem; }
+            .process-step { padding: 0 0 30px 60px !important; }
+            .process-wrapper::after { left: 20px; }
+            .process-icon { width: 40px; height: 40px; font-size: 1.1rem; border-width: 3px; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .review-card { min-width: 100%; padding: 30px 20px; }
+            .review-author { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .footer { padding-top: 60px; padding-bottom: 80px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR WITH +917778883856 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <a href="index.html"><img src="logo.png" alt="Detailing Experts Logo"></a>
+        </div>
+        
+        <div class="nav-center">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            
+            <div class="mega-dropdown">
+                <a href="services.html" class="active">Services <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 5px;"></i></a>
+                <div class="mega-content">
+                    <div class="mega-col">
+                        <h4 class="font-heading">Core Detailing</h4>
+                        <a href="carwash.html"><i class="fa-solid fa-shield-halved"></i> Premium Car Wash & Car Spa</a>
+                        <a href="exterior.html"><i class="fa-solid fa-car"></i> Exterior Detailing</a>
+                        <a href="interior.html"><i class="fa-solid fa-couch"></i> Interior Detailing</a>
+                        <a href="paint-correction.html"><i class="fa-solid fa-spray-can-sparkles"></i> Paint Correction (SRS)</a>
+                        <a href="engine.html"><i class="fa-solid fa-gears"></i> Engine Bay Detailing</a>
+                    </div>
+                    <div class="mega-col">
+                        <h4 class="font-heading">Premium Protection</h4>
+                        <a href="carwash.html"><i class="fa-solid fa-shield-halved"></i> Premium Car Wash & Car Spa</a>
+                        <a href="ceramic-coating.html"><i class="fa-solid fa-shield-halved"></i> Ceramic Coating</a>
+                        <a href="graphene-coating.html"><i class="fa-solid fa-gem"></i> Graphene Coating</a>
+                        <a href="ppf.html"><i class="fa-solid fa-layer-group"></i> Paint Protection Film (PPF)</a>
+                        <a href="glass.html"><i class="fa-regular fa-window-maximize"></i> Windshield & Glass Protection</a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="products.html">Products</a>
+            <a href="media.html">Gallery</a>
+           
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="tel:+917778883856" class="nav-icon-btn" aria-label="Call Us"><i class="fa-solid fa-phone"></i></a>
+            <a href="appointment.html" class="btn-outline">Book Now</a>
+            <button class="nav-icon-btn mobile-toggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- 1. PREMIUM HERO SECTION -->
+    <header class="spa-hero">
+        <div class="spa-hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h1>Premium Car Wash <br>& Car Spa</h1>
+            <p>Professional maintenance and rejuvenation for a cleaner, fresher vehicle in Vadodara and Godhra.</p>
+            <div class="hero-btn-group">
+                <a href="appointment.html" class="btn-premium">Book Now <i class="fa-regular fa-calendar-check"></i></a>
+                <a href="https://wa.me/917778883856" class="btn-outline btn-outline-white" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. WHY CHOOSE OUR CAR SPA -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title font-heading">Why Choose Our Car Spa</h2>
+                <p class="section-subtitle">A careful service process focused on professional car care, consistent results and a thorough final inspection.</p>
+            </div>
+            
+            <div class="wcu-grid">
+                <div class="wcu-card reveal">
+                    <div class="wcu-icon-box"><i class="fa-solid fa-gem"></i></div>
+                    <h4 class="font-heading">Premium Quality</h4>
+                    <p>Careful washing and drying practices with professional-grade car care products and suitable microfiber towels.</p>
+                </div>
+                <div class="wcu-card reveal" style="transition-delay: 0.1s;">
+                    <div class="wcu-icon-box"><i class="fa-solid fa-leaf"></i></div>
+                    <h4 class="font-heading">Careful Process</h4>
+                    <p>A structured wash process helps remove everyday dirt while treating exterior surfaces with appropriate care.</p>
+                </div>
+                <div class="wcu-card reveal" style="transition-delay: 0.2s;">
+                    <div class="wcu-icon-box"><i class="fa-solid fa-user-tie"></i></div>
+                    <h4 class="font-heading">Experienced Detailing Team</h4>
+                    <p>Our experienced detailing team handles each vehicle carefully and follows a consistent service process.</p>
+                </div>
+                <div class="wcu-card reveal" style="transition-delay: 0.3s;">
+                    <div class="wcu-icon-box"><i class="fa-solid fa-stopwatch"></i></div>
+                    <h4 class="font-heading">Quick Service</h4>
+                    <p>Turnaround depends on vehicle size, condition and the selected package; our team provides an estimate after inspection.</p>
+                </div>
+                <div class="wcu-card reveal" style="transition-delay: 0.4s;">
+                    <div class="wcu-icon-box"><i class="fa-solid fa-face-smile"></i></div>
+                    <h4 class="font-heading">Final Quality Check</h4>
+                    <p>A final inspection helps us check the completed work before the vehicle is handed back.</p>
+                </div>
+                <div class="wcu-card reveal" style="transition-delay: 0.5s;">
+                    <div class="wcu-icon-box"><i class="fa-solid fa-robot"></i></div>
+                    <h4 class="font-heading">Professional Car Care</h4>
+                    <p>A professional service environment, suitable tools and careful handling support consistent car care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. OUR PREMIUM CAR SPA SERVICES -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title font-heading">Our Car Spa Services</h2>
+                <p class="section-subtitle">Professional wash and refresh treatments for routine vehicle care. Deeper specialist services are available on their dedicated pages.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon-large"><i class="fa-solid fa-soap"></i></div>
+                    <h3 class="font-heading">Exterior Foam Wash</h3>
+                    <p>An exterior pre-rinse and foam wash help loosen everyday dirt before careful hand cleaning and rinsing.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <div class="service-icon-large"><i class="fa-solid fa-couch"></i></div>
+                    <h3 class="font-heading">Interior Refresh</h3>
+                    <p>Routine cabin cleaning can include vacuuming and surface cleaning; deeper stain treatment is handled through our dedicated interior detailing service.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon-large"><i class="fa-solid fa-wind"></i></div>
+                    <h3 class="font-heading">Vacuum Cleaning</h3>
+                    <p>Careful vacuuming of accessible cabin and luggage areas to remove loose dust and everyday debris.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.3s;">
+                    <div class="service-icon-large"><i class="fa-solid fa-spray-can"></i></div>
+                    <h3 class="font-heading">Dashboard & Trim Cleaning</h3>
+                    <p>Dashboard and accessible trim surfaces are cleaned and finished according to the selected package.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-large"><i class="fa-solid fa-circle-notch"></i></div>
+                    <h3 class="font-heading">Tyre Dressing</h3>
+                    <p>Wheel and tyre surfaces are cleaned, with tyre dressing applied where included in the selected package.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <div class="service-icon-large"><i class="fa-solid fa-table-cells-large"></i></div>
+                    <h3 class="font-heading">Glass Cleaning</h3>
+                    <p>Interior and exterior glass cleaning helps remove everyday marks and supports clearer visibility.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon-large"><i class="fa-solid fa-gears"></i></div>
+                    <h3 class="font-heading">Dedicated Engine Bay Care</h3>
+                    <p>For deeper engine compartment treatment, choose our dedicated <a href="engine.html" style="color: var(--brand-red); font-weight: 600;">Engine Bay Detailing</a> service.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.3s;">
+                    <div class="service-icon-large"><i class="fa-solid fa-droplet"></i></div>
+                    <h3 class="font-heading">Coating Maintenance</h3>
+                    <p>Vehicles with long-term protection may need suitable maintenance care. Explore our <a href="ceramic-coating.html" style="color: var(--brand-red); font-weight: 600;">Ceramic Coating</a> service for dedicated protection options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- 5. PRICING SECTION -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title font-heading">Premium Pricing</h2>
+                <p class="section-subtitle">Three clear wash packages with confirmed pricing. Ask our team which option best suits your vehicle and cleaning needs.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <h3 class="font-heading">Eco Car Wash</h3>
+                    <div class="pricing-price"><span>₹</span> 500</div>
+                    <ul class="pricing-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Exterior Pre-Rinse</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Foam Wash</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Careful Hand Cleaning</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Safe Drying</li>
+                    </ul>
+                    <a href="appointment.html" class="btn-outline">Book Eco Wash</a>
+                </div>
+
+                <div class="pricing-card reveal" style="transition-delay: 0.1s;">
+                    <h3 class="font-heading">Normal Wax Wash</h3>
+                    <div class="pricing-price"><span>₹</span> 699</div>
+                    <ul class="pricing-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Exterior Pre-Rinse</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Foam Wash</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Careful Hand Cleaning</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Wax Finish</li>
+                    </ul>
+                    <a href="appointment.html" class="btn-outline">Book Wax Wash</a>
+                </div>
+
+                <div class="pricing-card reveal" style="transition-delay: 0.2s;">
+                    <h3 class="font-heading">Thick Wash</h3>
+                    <div class="pricing-price"><span>₹</span> 1,199</div>
+                    <ul class="pricing-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Exterior Pre-Rinse</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Thick Foam Wash</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Careful Hand Cleaning</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Final Inspection</li>
+                    </ul>
+                    <a href="appointment.html" class="btn-outline">Book Thick Wash</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. BENEFITS SECTION -->
+    <section class="section-padding bg-dark">
+        <div class="container benefits-container">
+            <div class="benefits-img reveal">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070" alt="Benefits of Car Spa">
+            </div>
+            <div class="benefits-content reveal" style="transition-delay: 0.2s;">
+                <h2 class="section-title font-heading" style="color: #fff; font-size: 2.8rem;">Beyond Just Clean</h2>
+                <p style="color: var(--text-light); font-size: 1.1rem; line-height: 1.7;">A professional car wash and spa helps keep everyday dirt under control and refreshes the areas covered by your selected package. Here are practical benefits:</p>
+                
+                <ul class="benefits-list">
+                    <li><i class="fa-solid fa-shield"></i> <span style="color:#fff;">Cleaner Paintwork</span></li>
+                    <li><i class="fa-solid fa-sparkles"></i> <span style="color:#fff;">Refreshed Appearance</span></li>
+                    <li><i class="fa-solid fa-calendar-check"></i> <span style="color:#fff;">Easier Routine Maintenance</span></li>
+                    <li><i class="fa-solid fa-arrow-trend-up"></i> <span style="color:#fff;">Cleaner Cabin</span></li>
+                    <li><i class="fa-solid fa-wind"></i> <span style="color:#fff;">Fresher Interior</span></li>
+                    <li><i class="fa-solid fa-viruses"></i> <span style="color:#fff;">Cleaner Glass & Visibility</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. GALLERY PREVIEW WITH FULLSCREEN CLICK FUNCTIONALITY -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title font-heading">Car Spa Gallery</h2>
+                <p class="section-subtitle">Click on any photo below to view the full resolution showcase.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large reveal">
+                    <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?q=80&w=2000" alt="Professional foam car wash service">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i><h4 class="font-heading">Foam Wash Magic</h4></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800" alt="Car wash process and exterior cleaning">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1550524514-9989658455e9?q=80&w=800" alt="Vehicle exterior cleaning detail">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1605810731110-30560a66d9f3?q=80&w=800" alt="Professional car care wash process">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1506015391300-41528cbf020b?q=80&w=800" alt="Clean vehicle exterior after wash">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL OVERLAY -->
+    <div id="lightbox-modal">
+        <span id="lightbox-close"><i class="fa-solid fa-xmark"></i></span>
+        <img id="lightbox-img" src="" alt="Fullscreen Gallery Preview">
+    </div>
+
+    <!-- 8. FAQ SECTION -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title font-heading">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Got questions about our Car Wash & Spa? We've got answers.</p>
+            </div>
+            
+            <div class="faq-container reveal">
+                <div class="faq-item">
+                    <button class="faq-question">What is included in Premium Car Wash & Car Spa? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>The service focuses on professional vehicle cleaning and refresh treatments. Exact inclusions depend on the selected package. For deeper stain treatment, choose our dedicated interior detailing service; for engine bay care, use the dedicated engine detailing service.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How long does a car wash or car spa service take? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Service time depends on the vehicle size, condition and selected package. Our team can provide an estimated turnaround time after inspection.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What is the difference between Eco Car Wash and Normal Wax Wash? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Eco Car Wash is our ₹500 wash package, while Normal Wax Wash is priced at ₹699 and includes a wax finish. Our team can help you choose based on your vehicle and maintenance needs.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What is the price of the Thick Wash package? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>The Thick Wash package is priced at ₹1,199. Contact our team if you need help confirming which package is suitable for your vehicle.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is paint correction included in a car wash package? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>No. A normal car wash does not remove swirls or paint defects. For defect removal and surface refinement, please choose our dedicated Paint Correction service.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do I need to book an appointment in advance? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Booking in advance is recommended to reduce waiting time and help the team plan for your vehicle and selected package. You can use the appointment page, call us or contact us on WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Where is Premium Car Wash & Car Spa available? <i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Detailing Experts currently serves customers through its active locations in Vadodara and Godhra, Gujarat.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CALL TO ACTION WITH +917778883856 -->
+    <section class="cta-banner">
+        <div class="container reveal">
+            <h2 class="font-heading">Ready for a Spotless Ride?</h2>
+            <p>Choose the wash package that suits your vehicle and book your Premium Car Wash & Car Spa service in Vadodara or Godhra.</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="appointment.html" class="btn-premium" style="background: #fff; color: var(--brand-red);">Book Appointment <i class="fa-solid fa-calendar-check"></i></a>
+                <a href="tel:+917778883856" class="btn-premium" style="background: var(--text-dark); color: #fff;">Call Now <i class="fa-solid fa-phone"></i></a>
+                <a href="https://wa.me/917778883856" class="btn-premium" style="background: #25d366; color: #fff;">WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER MATCHED EXACTLY LIKE INDEX.HTML -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col reveal">
+                <a href="index.html" class="footer-logo"><img src="logo.png" alt="Detailing Experts"></a>
+                <p class="footer-about">Detailing Experts is India's premier luxury automotive detailing studio. With over 140+ locations, we specialize in advanced Paint Correction, 10H Graphene Coatings, and Self-Healing Grace Shield PPF to protect your prized investment.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col reveal" style="transition-delay: 0.1s;">
+                <h4 class="footer-title">Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="carwash.html">Premium Car Wash</a></li>
+                    <li><a href="paint-correction.html">Paint Correction (SRS)</a></li>
+                    <li><a href="ceramic-coating.html">Ceramic Coating</a></li>
+                    <li><a href="graphene-coating.html">Graphene Coating</a></li>
+                    <li><a href="ppf.html">Paint Protection Film</a></li>
+                    <li><a href="interior.html">Interior Detailing</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col reveal" style="transition-delay: 0.2s;">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="media.html">Gallery & Videos</a></li>
+                    <li><a href="blog.html">Detailing Blog</a></li>
+                    <li><a href="contact.html">Find a Studio</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col reveal" style="transition-delay: 0.3s;">
+                <h4 class="footer-title">Stay Protected</h4>
+                <p class="footer-about">Subscribe to our newsletter for the latest car care tips, exclusive offers, and product launches.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-premium" style="width: 100%; padding: 12px;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom reveal" style="transition-delay: 0.4s;">
+            <p>© 2026 Detailing Experts. All Rights Reserved. Protected by Grace Shield PPF.</p>
+            <div class="footer-legal">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms & Conditions</a>
+                <a href="sitemap.xml">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE BOTTOM BAR WITH +917778883856 -->
+    <div class="sticky-bar">
+        <a href="tel:+917778883856" class="sticky-btn sticky-call"><i class="fa-solid fa-phone"></i> <span>Call Us</span></a>
+        <a href="https://wa.me/917778883856" target="_blank" rel="noopener" class="sticky-btn sticky-wa"><i class="fa-brands fa-whatsapp"></i> <span>WhatsApp</span></a>
+        <a href="appointment.html" class="sticky-btn sticky-book"><i class="fa-regular fa-calendar-check"></i> <span>Book Now</span></a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Sticky Navbar Handling
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // 2. Mobile Menu Toggle
+            const mobileToggle = document.querySelector('.mobile-toggle');
+            const navCenter = document.querySelector('.nav-center');
+            if(mobileToggle && navCenter) {
+                mobileToggle.addEventListener('click', () => {
+                    navCenter.classList.toggle('mobile-active');
+                });
+            }
+
+            // 3. Scroll Reveal Animations
+            const revealElements = document.querySelectorAll('.reveal, .reveal-zoom');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 4. FAQ Accordion System
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                if(question) {
+                    question.addEventListener('click', () => {
+                        const isActive = item.classList.contains('active');
+                        faqItems.forEach(faq => faq.classList.remove('active'));
+                        if (!isActive) {
+                            item.classList.add('active');
+                        }
+                    });
+                }
+            });
+
+            // 5. Mobile Mega Dropdown Toggle
+            const megaDropdowns = document.querySelectorAll('.mega-dropdown');
+            megaDropdowns.forEach(dropdown => {
+                const trigger = dropdown.querySelector(':scope > a');
+                if (trigger) {
+                    trigger.addEventListener('click', (e) => {
+                        if(window.innerWidth <= 991) {
+                            e.preventDefault();
+                            dropdown.classList.toggle('active');
+                        }
+                    });
+                }
+            });
+
+            // 6. Interactive Lightbox Modal Logic for Full Resolution Gallery Images
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            const lightboxModal = document.getElementById('lightbox-modal');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxClose = document.getElementById('lightbox-close');
+
+            galleryItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    const img = item.querySelector('img');
+                    if (img) {
+                        lightboxImg.src = img.src;
+                        lightboxModal.classList.add('active');
+                    }
+                });
+            });
+
+            if (lightboxClose && lightboxModal) {
+                lightboxClose.addEventListener('click', () => {
+                    lightboxModal.classList.remove('active');
+                });
+                
+                lightboxModal.addEventListener('click', (e) => {
+                    if (e.target !== lightboxImg) {
+                        lightboxModal.classList.remove('active');
+                    }
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>x
